@@ -46,7 +46,7 @@
     "@wordpress/notices": "^5.55.0",
     "@wordpress/scripts": "^35.0.0",
     "@wordpress/theme": "^2.1.0",
-    "@wp-playground/cli": "^3.0.0",
+    "@wp-playground/cli": "^3.1.72",
     "husky": "^9.1.7",
     "lint-staged": "^17.5.0",
     "webpack-remove-empty-scripts": "^1.1.1"
